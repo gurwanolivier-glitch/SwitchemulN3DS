@@ -1,0 +1,23 @@
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Configuration et secrets
+.env
+config.txt
+*.keys
+prod.keys
+token.txt
+
+# Jeux et archives
+*.nsp
+*.xci
+*.7z
+*.zip
+
+# Fichiers temporaires
+*.log
+.DS_Store
